@@ -40,7 +40,7 @@ A modern, responsive web application for managing airline bookings, built with N
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/your-username/JetStream-Airline_Management_System_UI.git
+   git clone https://github.com/MuhammadYaafay/JetStream-Airline_Management_System_UI.git
    cd JetStream-Airline_Management_System_UI
    ```
 
@@ -105,4 +105,4 @@ Contributions are welcome! Please follow these steps:
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+Released under the MIT License.
